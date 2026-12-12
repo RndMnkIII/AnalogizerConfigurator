@@ -43,7 +43,7 @@ class Program
  #.....#.#.   ##.#.....#.#.      #.     #.#.      #.  #.   #.     #.      #. #.
  #.    #.#.    #.#.    #.#.       #.   #. #.      #.  #.  #.      #.      #.  #
  #.    #.#.    #.#.    #.#######   ####.   #######.  #### ####### ####### #.  #
-============== C O N F I G U R A T O R   V 0.7 by @RndMnkIII ==================";
+============== C O N F I G U R A T O R   V 0.8 by @RndMnkIII ==================";
     static readonly Dictionary<int, string> MenuOptions = new Dictionary<int, string>
     {
         {1, "SNAC game controller options"},
@@ -99,7 +99,8 @@ class Program
         {0xf, "PS/2 Keyboard & Mouse + No SNAC game controller"},
         {0x11, "PSX (Digital PAD) - PlayStation 1/2 digital gamepad"},
         {0x13, "PSX (Analog PAD) - PlayStation 1/2 analog gamepad"},
-        {0x14, "JVS RS485/RS232 - JVS IO board device"}
+        {0x14, "JVS RS485/RS232 - JVS IO board device"},
+        {0x15, "N64 - Nintendo 64 controllers (Joybus), up to 4 pads"}
     };
 
 
